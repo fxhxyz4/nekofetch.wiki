@@ -1,0 +1,1 @@
+Nekofetch is written in nodejs using os modules & child_process for more flexible retrieval of system information. 
