@@ -20,7 +20,7 @@
 + **in the last line of bashrc:**
 
 ```bash
-    export CONFIG_PATH=/path_to_config.json && ./path_to_file/nekofetch-linux
+    export CONFIG_PATH=/path_to_config.json ./path_to_file/nekofetch-linux
 ```
 
 
