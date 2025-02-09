@@ -3,8 +3,6 @@
 + #### **[Download release for your os](https://github.com/fxhxyz4/nekofetch/releases).**
 + #### **[Check OS support](https://github.com/fxhxyz4/nekofetch/wiki/os).**
 
-+ + + + + + + + + + + + + + + + + + + + + + 
-
 ## **🐧Linux Installation**
 + **sudo nano ~/.bashrc**
 + **in the last line of bashrc:**
@@ -25,15 +23,6 @@
     export CONFIG_PATH=/path_to_config.json && ./path_to_file/nekofetch-linux
 ```
 
-
-
 ## **🍎 OSX Installation**
 
-
-
-+ + + + + + + + + + + + + + + + + + + + + + 
-
-
 ## **🖥️ Windows Installation**
-
-+ + + + + + + + + + + + + + + + + + + + + + 
