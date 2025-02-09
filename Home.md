@@ -18,7 +18,7 @@ _Welcome to the nekofetch wiki!_
   + **[Random color](https://github.com/fxhxyz4/nekofetch/wiki/config#random)**
   + **[Foreground color](https://github.com/fxhxyz4/nekofetch/wiki/config#foreground)**
   + **[IP](https://github.com/fxhxyz4/nekofetch/wiki/config#ip)**
-
+  + **[Ansi colors](https://github.com/fxhxyz4/nekofetch/wiki/ansi)
 #
 
 + **Code & qa**
