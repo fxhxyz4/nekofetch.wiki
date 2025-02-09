@@ -80,7 +80,7 @@
 
 #
 
-## __foregroundColor__
+## __foreground__
 
 + ***custom color***
 
