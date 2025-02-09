@@ -62,7 +62,7 @@
 
 #
 
-## __randomColor__
+## __random__
 
 + ***random color in terminal***
 
