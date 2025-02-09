@@ -3,7 +3,7 @@
 + #### **[Download release for your os](https://github.com/fxhxyz4/nekofetch/releases).**
 + #### **[Check OS support](https://github.com/fxhxyz4/nekofetch/wiki/os).**
 
-+ + + + + + + + + + + + + + + + + + + + + + +
++ + + + + + + + + + + + + + + + + + + + + + 
 
 ## **🐧Linux Installation**
 + **sudo nano ~/.bashrc**
@@ -31,9 +31,9 @@
 
 
 
-+ + + + + + + + + + + + + + + + + + + + + + +
++ + + + + + + + + + + + + + + + + + + + + + 
 
 
 ## **🖥️ Windows Installation**
 
-+ + + + + + + + + + + + + + + + + + + + + + +
++ + + + + + + + + + + + + + + + + + + + + + 
