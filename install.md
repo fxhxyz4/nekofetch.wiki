@@ -4,6 +4,7 @@
 + #### **[Check OS support](https://github.com/fxhxyz4/nekofetch/wiki/os).**
 
 ## **🐧Linux Installation**
++ <ins>**Example in bash:**</ins>
 + **sudo nano ~/.bashrc**
 + **in the last line of bashrc:**
 
@@ -23,7 +24,14 @@
     export CONFIG_PATH=/path_to_config.json ./path_to_file/nekofetch-linux
 ```
 
-
++ <ins>**Example in fish:**</ins>
++ **sudo nano ~/.config/fish/config.fish**
++ **in the last line of config.fish:**
+```bash
+    set -x START_NEKO_PATH build/nekofetch-linux
+    set -x CONFIG_PATH $HOME/path_to_config/config.json
+    $START_NEKO_PATH
+```
 
 ## **🍎 OSX Installation**
 
