@@ -1,6 +1,6 @@
 # __Config__
 
-## __convert__
+### __convert__
 
 + ***convert image to ascii***
 
@@ -16,7 +16,7 @@
      "image": true,
 ```
 
-## __params__
+### __params:__
 
 + ***if image param true***
 
@@ -52,7 +52,7 @@
      "height": 14,
 ```
 
-## __art__
+### __art__
 
 + ***path for custom ascii***
 
@@ -62,7 +62,7 @@
 
 #
 
-## __random__
+### __random__
 
 + ***random color in terminal***
 
@@ -80,7 +80,7 @@
 
 #
 
-## __foreground__
+### __foreground__
 
 + ***custom color***
 
@@ -90,7 +90,7 @@
      "foregroundColor": "\u001B[96m",
 ```
 
-## __IP__
+### __IP__
 
 + ***visible ur ip address in terminal***
 
