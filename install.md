@@ -29,8 +29,8 @@
 + **sudo nano ~/.config/fish/config.fish**
 + **in the last line of config.fish:**
 ```bash
-    set -x START_NEKO_PATH build/nekofetch-linux
     set -x CONFIG_PATH $HOME/path_to_config/config.json
+    set -x START_NEKO_PATH $CONFIG_PATH build/nekofetch-linux
     $START_NEKO_PATH
 ```
 
