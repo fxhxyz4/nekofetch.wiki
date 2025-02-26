@@ -8,8 +8,6 @@
 + **sudo nano ~/.bashrc**
 + **in the last line of bashrc:**
 
-#
-
 + **version without custom config:**
 ```bash
     path_to_file/nekofetch-linux
@@ -22,7 +20,10 @@
 
 ```bash
     export CONFIG_PATH=/path_to_config.json ./path_to_file/nekofetch-linux
+    $CONFIG_PATH
 ```
+
+#
 
 + <ins>**Example in fish:**</ins>
 + **sudo nano ~/.config/fish/config.fish**
