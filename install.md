@@ -19,8 +19,8 @@
 + **in the last line of bashrc:**
 
 ```bash
-    export CONFIG_PATH=/path_to_config.json ./path_to_file/nekofetch-linux
-    $CONFIG_PATH
+    export CONFIG_PATH=/path_to_config.json 
+    ./path_to_file/nekofetch-linux --config $CONFIG_PATH
 ```
 
 #
@@ -29,9 +29,8 @@
 + **sudo nano ~/.config/fish/config.fish**
 + **in the last line of config.fish:**
 ```bash
-    set -x CONFIG_PATH $HOME/path_to_config/config.json
-    set -x START_NEKO_PATH $CONFIG_PATH build/nekofetch-linux
-    $START_NEKO_PATH
+    set -x CONFIG_PATH $HOME/Desktop/dev/nekofetch/config/default.json
+    $HOME/Desktop/dev/nekofetch/build/nekofetch-linux --config $CONFIG_PATH
 ```
 
 ## **🍎 OSX Installation**
