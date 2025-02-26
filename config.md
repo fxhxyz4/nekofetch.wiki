@@ -88,6 +88,8 @@
      "foregroundColor": "\u001B[96m",
 ```
 
+#
+
 ### __IP:__
 
 + ***visible ur ip address in terminal***
