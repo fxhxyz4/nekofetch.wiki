@@ -36,15 +36,11 @@
      "fit": "box",
 ```
 
-#
-
 + ***width***
 
 ```js
      "width": 18,
 ```
-
-#
 
 + ***height***
 
@@ -52,7 +48,9 @@
      "height": 14,
 ```
 
-### __art__
+#
+
+### __art:__
 
 + ***path for custom ascii***
 
@@ -62,7 +60,7 @@
 
 #
 
-### __random__
+### __random:__
 
 + ***random color in terminal***
 
@@ -80,7 +78,7 @@
 
 #
 
-### __foreground__
+### __foreground:__
 
 + ***custom color***
 
@@ -90,7 +88,7 @@
      "foregroundColor": "\u001B[96m",
 ```
 
-### __IP__
+### __IP:__
 
 + ***visible ur ip address in terminal***
 
