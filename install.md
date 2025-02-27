@@ -20,7 +20,7 @@
 
 ```bash
     export CONFIG_PATH=/path_to_config.json 
-    ./path_to_file/nekofetch-linux --config $CONFIG_PATH
+    $HOME/path_to_file/nekofetch-linux
 ```
 
 #
@@ -30,7 +30,7 @@
 + **in the last line of config.fish:**
 ```bash
     set -x CONFIG_PATH $HOME/path_to_config.json
-    $HOME/path_to_file/nekofetch-linux --config $CONFIG_PATH
+    $HOME/path_to_file/nekofetch-linux
 ```
 
 ## **🍎 OSX Installation**
