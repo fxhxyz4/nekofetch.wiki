@@ -29,8 +29,8 @@
 + **sudo nano ~/.config/fish/config.fish**
 + **in the last line of config.fish:**
 ```bash
-    set -x CONFIG_PATH $HOME/Desktop/dev/nekofetch/config/default.json
-    $HOME/Desktop/dev/nekofetch/build/nekofetch-linux --config $CONFIG_PATH
+    set -x CONFIG_PATH $HOME/path_to_config.json
+    $HOME/path_to_file/nekofetch-linux --config $CONFIG_PATH
 ```
 
 ## **🍎 OSX Installation**
