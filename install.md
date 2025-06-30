@@ -39,3 +39,8 @@
 
 ## **🖥️ Windows Installation**
 
+install exe and write to pwsh profile
+```notepad $PROFILE```
+
+```& "C:\Users\username\Desktop\path_to_exe\nekofetch-win.exe" 2>$null```
+
