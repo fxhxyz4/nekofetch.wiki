@@ -6,7 +6,7 @@
       <h4>its a pre-release version</h4>
    </li>
    <li>
-      <h4>only linux version work</h4>
+      <h4>linux and windows version work</h4>
    </li>
  </ul>
 </details>
